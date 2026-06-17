@@ -1,0 +1,67 @@
+/* Doña Nilda — Spacing, radii, shadows, borders, motion, z-index.
+   Rustic-artisanal: soft (not pill-everything) corners, warm brown-tinted
+   shadows, generous market-stall spacing. */
+:root {
+  /* ---- Spacing (4px base) ---- */
+  --space-0:  0;
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-7:  32px;
+  --space-8:  40px;
+  --space-9:  48px;
+  --space-10: 64px;
+  --space-11: 80px;
+  --space-12: 96px;
+  --space-14: 128px;
+
+  /* ---- Radii ---- */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   12px;  /* default control / input */
+  --radius-lg:   16px;  /* cards */
+  --radius-xl:   22px;  /* big cards / sheets */
+  --radius-2xl:  32px;
+  --radius-pill: 999px; /* chips, badges, segmented controls */
+  --radius-card: var(--radius-lg);
+  --radius-button: var(--radius-md);
+
+  /* ---- Borders ---- */
+  --border-width:       1px;
+  --border-width-thick: 2px;
+
+  /* ---- Shadows (warm brown-tinted, soft) ---- */
+  --shadow-xs:  0 1px 2px rgba(43,25,15,0.06);
+  --shadow-sm:  0 2px 6px rgba(43,25,15,0.08);
+  --shadow-md:  0 8px 20px rgba(43,25,15,0.10);
+  --shadow-lg:  0 16px 40px rgba(43,25,15,0.14);
+  --shadow-xl:  0 28px 64px rgba(43,25,15,0.18);
+  --shadow-focus: 0 0 0 3px rgba(246,180,63,0.45); /* amber ring */
+  --shadow-inset-top: inset 0 1px 0 rgba(255,255,255,0.55);
+
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.2, 0.6, 0.2, 1); /* @kind other */
+  --ease-out:      cubic-bezier(0, 0, 0.2, 1); /* @kind other */
+  --ease-in:       cubic-bezier(0.4, 0, 1, 1); /* @kind other */
+  --ease-bounce:   cubic-bezier(0.34, 1.56, 0.64, 1); /* @kind other */ /* friendly press pop */
+  --dur-fast:  120ms; /* @kind other */
+  --dur:       200ms; /* @kind other */
+  --dur-slow:  320ms; /* @kind other */
+
+  /* ---- Z-index ---- */
+  --z-base:    0; /* @kind other */
+  --z-raised:  10; /* @kind other */
+  --z-sticky:  100; /* @kind other */
+  --z-overlay: 1000; /* @kind other */
+  --z-modal:   1100; /* @kind other */
+  --z-toast:   1200; /* @kind other */
+
+  /* ---- Layout ---- */
+  --container-sm:  640px; /* @kind spacing */
+  --container-md:  860px; /* @kind spacing */
+  --container-lg:  1120px; /* @kind spacing */
+  --tap-target:    44px; /* @kind spacing */ /* min hit area — critical for the comanda app */
+}

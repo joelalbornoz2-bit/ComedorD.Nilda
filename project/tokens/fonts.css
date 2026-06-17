@@ -1,0 +1,6 @@
+/* Doña Nilda — Webfonts
+   Warm humanist sans throughout (Nunito body / Fredoka display) + a handwritten
+   brush accent (Caveat) that echoes the hand-painted logo lettering.
+   NOTE: these are Google Fonts substitutions — the wordmark itself is custom
+   hand-lettering supplied as a raster logo (assets/logo-dona-nilda.png). */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Caveat:wght@500;600;700&display=swap');

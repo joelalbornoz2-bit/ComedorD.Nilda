@@ -1,0 +1,19 @@
+<!-- @dsCard group="Type" viewport="700x150" name="Numbers & prices" subtitle="Fredoka tabular feel for totals, comandas, prices (AR$)" -->
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/>
+<link rel="stylesheet" href="../../styles.css"/>
+<style>
+ html,body{margin:0}
+ body{background:var(--bg-canvas);font-family:var(--font-display);padding:24px;display:flex;gap:30px;align-items:center}
+ .block{display:flex;flex-direction:column;gap:4px}
+ .k{font-family:var(--font-body);font-size:11px;color:var(--text-muted);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+ .price{font-size:30px;font-weight:600;color:var(--brown-700);font-variant-numeric:tabular-nums}
+ .total{font-size:40px;font-weight:700;color:var(--red-600);font-variant-numeric:tabular-nums}
+ .qty{font-size:24px;font-weight:600;color:var(--olive-600);font-variant-numeric:tabular-nums}
+</style></head>
+<body>
+ <div class="block"><span class="k">Precio</span><span class="price">$8.500</span></div>
+ <div class="block"><span class="k">Cantidad</span><span class="qty">×3</span></div>
+ <div class="block"><span class="k">Mesa</span><span class="qty">07</span></div>
+ <div class="block"><span class="k">Total comanda</span><span class="total">$24.300</span></div>
+</body></html>

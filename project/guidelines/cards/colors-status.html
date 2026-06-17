@@ -1,0 +1,20 @@
+<!-- @dsCard group="Colors" viewport="700x180" name="Comanda status colours" subtitle="Order lifecycle in the waiter app — nuevo → pagado" -->
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/>
+<link rel="stylesheet" href="../../styles.css"/>
+<style>
+ html,body{margin:0}
+ body{background:var(--bg-canvas);font-family:var(--font-body);padding:24px;display:flex;gap:12px}
+ .st{flex:1;border-radius:var(--radius-lg);padding:16px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid rgba(0,0,0,.04)}
+ .dot{width:14px;height:14px;border-radius:var(--radius-pill)}
+ .pill{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.02em;padding:5px 11px;border-radius:var(--radius-pill)}
+ .name{font-family:var(--font-display);font-weight:600;font-size:14px;color:var(--text-strong)}
+ .es{font-size:11px;color:var(--text-muted)}
+</style></head>
+<body>
+ <div class="st" style="background:var(--status-nuevo-bg)"><span class="pill" style="background:var(--amber-500);color:var(--ink-900)">NUEVO</span><span class="name">Nuevo</span><span class="es">recién tomado</span></div>
+ <div class="st" style="background:var(--status-preparando-bg)"><span class="pill" style="background:var(--red-500);color:#fff">EN COCINA</span><span class="name">Preparando</span><span class="es">en la cocina</span></div>
+ <div class="st" style="background:var(--status-listo-bg)"><span class="pill" style="background:var(--green-500);color:#fff">LISTO</span><span class="name">Listo</span><span class="es">para servir</span></div>
+ <div class="st" style="background:var(--status-entregado-bg)"><span class="pill" style="background:var(--stone-500);color:#fff">EN MESA</span><span class="name">Entregado</span><span class="es">servido</span></div>
+ <div class="st" style="background:var(--status-pagado-bg)"><span class="pill" style="background:var(--olive-600);color:#fff">PAGADO</span><span class="name">Pagado</span><span class="es">mesa cerrada</span></div>
+</body></html>
