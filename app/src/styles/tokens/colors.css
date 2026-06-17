@@ -1,0 +1,128 @@
+/* Doña Nilda — Color tokens
+   Sampled from the hand-painted brand: horno brown, brasa amber, ají red,
+   monte olive, on warm cream "papel". */
+:root {
+  /* ---- Brown · horno / madera (primary) ---- */
+  --brown-900: #2B190F;
+  --brown-800: #432718;
+  --brown-700: #6E3C1E;
+  --brown-600: #8A4A24; /* brand brown — the wordmark */
+  --brown-500: #A45E30;
+  --brown-400: #C08A5E;
+  --brown-300: #D8B595;
+  --brown-200: #EAD6C4;
+  --brown-100: #F4E8DC;
+
+  /* ---- Amber · sol / brasa (secondary) ---- */
+  --amber-700: #B9700F;
+  --amber-600: #D9821A;
+  --amber-500: #EE9F1E; /* brand amber — the brush underline */
+  --amber-400: #F6B43F;
+  --amber-300: #FACF7C;
+  --amber-200: #FCE4B4;
+  --amber-100: #FDF3DC;
+
+  /* ---- Red · ají / picante (accent) ---- */
+  --red-700: #9E241C;
+  --red-600: #BE2C22;
+  --red-500: #C9342B; /* brand red — tagline & script */
+  --red-400: #DB5A4E;
+  --red-300: #EC9389;
+  --red-200: #F4C9C3;
+  --red-100: #FAE7E3;
+
+  /* ---- Olive · monte / hierba (deep accent) ---- */
+  --olive-800: #222A14;
+  --olive-700: #2F3A1E;
+  --olive-600: #3E4A2B; /* brand olive — promo blocks */
+  --olive-500: #556239;
+  --olive-400: #7C8957;
+  --olive-300: #A6B186;
+  --olive-200: #CDD3B6;
+  --olive-100: #EBEEDD;
+
+  /* ---- Green · listo / fresco (status only) ---- */
+  --green-600: #2F7A4A;
+  --green-500: #3E8E5A;
+  --green-100: #DCEFE2;
+
+  /* ---- Neutrals · barro / arena (warm) ---- */
+  --white:    #FFFFFF;
+  --cream-50: #FDFAF3;
+  --cream-100:#F8F1E5;
+  --cream-200:#F1E7D6;
+  --sand-300: #E6D8C2;
+  --sand-400: #CDBBA0;
+  --stone-500:#9C8C76;
+  --stone-600:#776A58;
+  --ink-800:  #3B2C20;
+  --ink-900:  #241A12;
+
+  /* ================= Semantic aliases ================= */
+  /* Surfaces */
+  --bg-app:          var(--cream-100);
+  --bg-canvas:       var(--cream-50);
+  --surface-card:    var(--white);
+  --surface-raised:  var(--white);
+  --surface-sunken:  var(--cream-200);
+  --surface-brand:   var(--brown-600);
+  --surface-inverse: var(--olive-700);  /* dark promo blocks */
+  --surface-spice:   var(--red-500);
+
+  /* Text */
+  --text-strong:   var(--ink-900);
+  --text-body:     var(--ink-800);
+  --text-muted:    var(--stone-600);
+  --text-subtle:   var(--stone-500);
+  --text-brand:    var(--brown-600);
+  --text-on-brand: var(--white);
+  --text-on-accent:var(--ink-900);
+  --text-inverse:  var(--cream-50);
+  --text-link:     var(--brown-700);
+
+  /* Lines */
+  --border:        var(--sand-300);
+  --border-strong: var(--sand-400);
+  --border-brand:  var(--brown-300);
+  --divider:       #ECE0CD;
+  --ring:          var(--amber-400);
+
+  /* Interactive — primary (brown) */
+  --primary:        var(--brown-600);
+  --primary-hover:  var(--brown-700);
+  --primary-active: var(--brown-800);
+  --on-primary:     var(--white);
+
+  /* Interactive — accent (amber brasa) */
+  --accent:         var(--amber-500);
+  --accent-hover:   var(--amber-600);
+  --accent-active:  var(--amber-700);
+  --on-accent:      var(--ink-900);
+
+  /* Interactive — spice (red, destructive / hot) */
+  --danger:         var(--red-500);
+  --danger-hover:   var(--red-600);
+  --on-danger:      var(--white);
+
+  /* Feedback */
+  --success:        var(--green-500);
+  --success-bg:     var(--green-100);
+  --warning:        var(--amber-500);
+  --warning-bg:     var(--amber-100);
+  --error:          var(--red-500);
+  --error-bg:       var(--red-100);
+  --info:           var(--brown-500);
+  --info-bg:        var(--brown-100);
+
+  /* ---- Comanda order-status (waiter app) ---- */
+  --status-nuevo-bg:       var(--amber-100); /* recién tomado */
+  --status-nuevo-fg:       var(--amber-700);
+  --status-preparando-bg:  var(--red-100);   /* en cocina */
+  --status-preparando-fg:  var(--red-700);
+  --status-listo-bg:       var(--green-100); /* para servir */
+  --status-listo-fg:       var(--green-600);
+  --status-entregado-bg:   var(--cream-200); /* en mesa */
+  --status-entregado-fg:   var(--stone-600);
+  --status-pagado-bg:      var(--olive-100); /* cerrado */
+  --status-pagado-fg:      var(--olive-700);
+}

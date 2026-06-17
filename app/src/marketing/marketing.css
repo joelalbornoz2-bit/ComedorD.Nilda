@@ -1,0 +1,71 @@
+/* Doña Nilda — marketing site layout. Visual rules live in tokens; this file
+   is just responsive structure (grids/stacking) the inline-styled prototype
+   didn't need to handle. */
+
+.dn-container {
+  max-width: var(--container-lg);
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.dn-nav-links {
+  display: flex;
+  gap: 26px;
+}
+
+.dn-nav-toggle {
+  display: none;
+}
+
+.dn-hero {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+  padding: 56px 0 40px;
+}
+
+.dn-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.dn-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.dn-grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.dn-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 860px) {
+  .dn-hero { grid-template-columns: 1fr; padding-top: 32px; }
+  .dn-grid-3 { grid-template-columns: 1fr 1fr; }
+  .dn-grid-2 { grid-template-columns: 1fr; gap: 28px; }
+  .dn-grid-gallery { grid-template-columns: repeat(2, 1fr); }
+  .dn-form-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 620px) {
+  .dn-container { padding: 0 18px; }
+  .dn-nav-links { display: none; }
+  .dn-nav-cta { display: none; }
+  .dn-nav-toggle { display: inline-flex; }
+  .dn-grid-3 { grid-template-columns: 1fr; }
+}
+
+.dn-faq-item + .dn-faq-item {
+  border-top: 1px solid var(--divider);
+}
