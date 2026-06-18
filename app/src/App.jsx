@@ -9,7 +9,7 @@ import { ComandaScreen } from './comanda/screens/ComandaScreen.jsx';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ComandaProvider>
         <Routes>
           <Route path="/" element={<MarketingSite />} />
